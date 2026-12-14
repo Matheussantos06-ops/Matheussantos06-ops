@@ -6,8 +6,11 @@ Saudações! Meu nome é Matheus dos Santos Silva, atualmente estou graduando em
 No decorrer do meu aprendizado com o Programa Trilhas, desenvolvi as habilidades para formular um website por meio do conhecimento de estruturas HTML, JavaScript, CSS e também a como utilizar o Git, Github e o VsCode. Abaixo estão os meus projetos em destaque que eu pude desenvolver ao longo do programa.
 
 **[Portfólio Profissional (Desafio 01)](https://github.com/Matheussantos06-ops/Desafio_01):** Página pessoal responsiva reunindo minha trajetória, certificados e projetos desenvolvidos ao longo do programa.
+
 **[Formulário de Inscrição (Desafio 02)](https://github.com/Matheussantos06-ops/Desafio-02):** Formulário feito em dupla com um colaborador com o objetivo de aprender a mexer com estruturas de validação e estilização.
+
 **[Sistema de Jogadores (Módulo 02)](https://github.com/Matheussantos06-ops/M-dulo-2--Sistema-de-jogadores):** Aplicação em JavaScript focada em lógica de programação e gerenciamento de dados de jogadores.
+
 **[Casa Assombrada (Módulo 04)](https://github.com/Matheussantos06-ops/Modulo04):** Projeto teste interativo em JavaScript explorando estruturas condicionais.
 
 <!--
